@@ -70,7 +70,7 @@ Page({
   setType(event) {
     const type = Number(event.currentTarget.dataset.type)
     if (type === this.data.type) return
-    this.setData({ type, images: [], video: null })
+    this.setData({ type })
   },
   onTitleInput(event) { this.setData({ title: event.detail.value }) },
   onContentInput(event) { this.setData({ content: event.detail.value }) },
@@ -191,7 +191,7 @@ Page({
 
       const category = this.data.categoryIndex >= 0 ? this.data.categories[this.data.categoryIndex] : null
       const tags = this.data.tagsText
-        .split(/[，,\s]+/)
+        .split(/[，,\\s]+/)
         .map(tag => tag.replace(/^#/, '').trim())
         .filter(Boolean)
         .slice(0, 10)
