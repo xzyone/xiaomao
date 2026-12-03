@@ -191,7 +191,7 @@ Page({
 
       const category = this.data.categoryIndex >= 0 ? this.data.categories[this.data.categoryIndex] : null
       const tags = this.data.tagsText
-        .split(/[，,\\s]+/)
+        .split(/[，,\s]+/)
         .map(tag => tag.replace(/^#/, '').trim())
         .filter(Boolean)
         .slice(0, 10)
