@@ -70,7 +70,7 @@ Page({
   setType(event) {
     const type = Number(event.currentTarget.dataset.type)
     if (type === this.data.type) return
-    this.setData({ type, images: [], video: null })
+    this.setData({ type })
   },
   onTitleInput(event) { this.setData({ title: event.detail.value }) },
   onContentInput(event) { this.setData({ content: event.detail.value }) },
